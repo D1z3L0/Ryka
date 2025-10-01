@@ -68,7 +68,20 @@ namespace IKNine.Pages
         }
         private void Filtr(object sender, RoutedEventArgs e)
         {
-
+            var newYkrf = new YKRF
+            {
+                IDYK = ykrfList.Count + 1,
+                Stat = "Новая статья",
+                textstat = "Новое преступление",
+                Heavy = "Средняя",
+                srok = 5,
+                udo = true,
+                workda = true
+            };
+            ykrfList.Add(newYkrf);
+            YkrfDataGrid.ItemsSource = null;
+            YkrfDataGrid.ItemsSource = ykrfList;
         }
+    }
     }
 }
