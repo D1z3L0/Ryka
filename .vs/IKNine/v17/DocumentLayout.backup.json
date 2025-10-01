@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\New\\source\\repos\\IKNine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{771FF2A8-1107-4083-9070-0E95481ADE45}|IKNine\\IKNine.csproj|c:\\users\\new\\source\\repos\\iknine\\iknine\\pages\\workpages.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{771FF2A8-1107-4083-9070-0E95481ADE45}|IKNine\\IKNine.csproj|solutionrelative:iknine\\pages\\workpages.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_NEW_SOURCE_REPOS_IKNINE_IKNINE_IKDATEBASE.MDF/True/SqlTable/dbo.Rabota.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkPages.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\New\\source\\repos\\IKNine\\IKNine\\Pages\\WorkPages.xaml.cs",
+              "RelativeDocumentMoniker": "IKNine\\Pages\\WorkPages.xaml.cs",
+              "ToolTip": "C:\\Users\\New\\source\\repos\\IKNine\\IKNine\\Pages\\WorkPages.xaml.cs",
+              "RelativeToolTip": "IKNine\\Pages\\WorkPages.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:32:39.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Rabota [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_NEW_SOURCE_REPOS_IKNINE_IKNINE_IKDATEBASE.MDF/True/SqlTable/dbo.Rabota.sql",
+              "ToolTip": "dbo.Rabota [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-05-27T15:31:57.98Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

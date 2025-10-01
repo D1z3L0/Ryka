@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище ikdatebaseModelContainer" CdmEntityContainer="ikdatebaseEntities">
+    <EntitySetMapping Name="Rabota">
+      <EntityTypeMapping TypeName="ikdatebaseModel.Rabota">
+        <MappingFragment StoreEntitySet="Rabota">
+          <ScalarProperty Name="IDWORK" ColumnName="IDWORK" />
+          <ScalarProperty Name="prof" ColumnName="prof" />
+          <ScalarProperty Name="needskill" ColumnName="needskill" />
+          <ScalarProperty Name="workkooficent" ColumnName="workkooficent" />
+          <ScalarProperty Name="money" ColumnName="money" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Ychet">
+      <EntityTypeMapping TypeName="ikdatebaseModel.Ychet">
+        <MappingFragment StoreEntitySet="Ychet">
+          <ScalarProperty Name="IDYCH" ColumnName="IDYCH" />
+          <ScalarProperty Name="IDYK" ColumnName="IDYK" />
+          <ScalarProperty Name="IDPIR" ColumnName="IDPIR" />
+          <ScalarProperty Name="UDO" ColumnName="UDO" />
+          <ScalarProperty Name="Sroksizo" ColumnName="Sroksizo" />
+          <ScalarProperty Name="Kooficent" ColumnName="Kooficent" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="YKRF">
+      <EntityTypeMapping TypeName="ikdatebaseModel.YKRF">
+        <MappingFragment StoreEntitySet="YKRF">
+          <ScalarProperty Name="IDYK" ColumnName="IDYK" />
+          <ScalarProperty Name="Stat" ColumnName="Stat" />
+          <ScalarProperty Name="textstat" ColumnName="textstat" />
+          <ScalarProperty Name="Heavy" ColumnName="Heavy" />
+          <ScalarProperty Name="srok" ColumnName="srok" />
+          <ScalarProperty Name="udo" ColumnName="udo" />
+          <ScalarProperty Name="workda" ColumnName="workda" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Zeki">
+      <EntityTypeMapping TypeName="ikdatebaseModel.Zeki">
+        <MappingFragment StoreEntitySet="Zeki">
+          <ScalarProperty Name="IDPIR" ColumnName="IDPIR" />
+          <ScalarProperty Name="FIO" ColumnName="FIO" />
+          <ScalarProperty Name="Gender" ColumnName="Gender" />
+          <ScalarProperty Name="Birhday" ColumnName="Birhday" />
+          <ScalarProperty Name="Heatlh" ColumnName="Heatlh" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ZekiRabota">
+      <EntityTypeMapping TypeName="ikdatebaseModel.ZekiRabota">
+        <MappingFragment StoreEntitySet="ZekiRabota">
+          <ScalarProperty Name="IDRAB" ColumnName="IDRAB" />
+          <ScalarProperty Name="IDPIR" ColumnName="IDPIR" />
+          <ScalarProperty Name="IDWORK" ColumnName="IDWORK" />
+          <ScalarProperty Name="daywork" ColumnName="daywork" />
+          <ScalarProperty Name="hourwork" ColumnName="hourwork" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

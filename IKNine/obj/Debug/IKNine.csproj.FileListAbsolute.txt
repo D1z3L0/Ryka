@@ -1,0 +1,49 @@
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\IKNine.exe.config
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\IKNine.exe
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\IKNine.pdb
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.csproj.AssemblyReference.cache
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\MainWindow.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\MainPage.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\WorkPages.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\WorkPirsonPages.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\YchetPages.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\YKRFPages.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\ZekiPages.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\App.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine_Content.g.cs
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine_MarkupCompile.cache
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine_MarkupCompile.lref
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\MainWindow.baml
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\MainPage.baml
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\WorkPages.baml
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\WorkPirsonPages.baml
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\YchetPages.baml
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\YKRFPages.baml
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\Pages\ZekiPages.baml
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.g.resources
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.Properties.Resources.resources
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.csproj.GenerateResource.cache
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.csproj.CoreCompileInputs.cache
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.exe
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.pdb
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.exe.config
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\ikdatebase.mdf
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\ikdatebase_log.ldf
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\EntityFramework.dll
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\EntityFramework.xml
+C:\Users\New\source\repos\IKNine\IKNine\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\New\source\repos\IKNine\IKNine\obj\Debug\IKNine.csproj.Up2Date
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\IKNine.csproj.AssemblyReference.cache
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\MainWindow.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\Pages\MainPage.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\Pages\WorkPages.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\Pages\WorkPirsonPages.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\Pages\YchetPages.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\Pages\YKRFPages.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\Pages\ZekiPages.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\App.g.cs
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\IKNine_MarkupCompile.cache
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\IKNine_MarkupCompile.lref
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\IKNine.exe
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\IKNine.pdb
+C:\Users\New\Desktop\IKNine — копия (2)\IKNine\obj\Debug\IKNine_Content.g.cs

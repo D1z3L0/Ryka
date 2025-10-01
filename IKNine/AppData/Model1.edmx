@@ -1,0 +1,356 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="Хранилище ikdatebaseModel" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Rabota">
+          <Key>
+            <PropertyRef Name="IDWORK" />
+          </Key>
+          <Property Name="IDWORK" Type="int" Nullable="false" />
+          <Property Name="prof" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="needskill" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="workkooficent" Type="int" Nullable="false" />
+          <Property Name="money" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Ychet">
+          <Key>
+            <PropertyRef Name="IDYCH" />
+          </Key>
+          <Property Name="IDYCH" Type="int" Nullable="false" />
+          <Property Name="IDYK" Type="int" Nullable="false" />
+          <Property Name="IDPIR" Type="int" Nullable="false" />
+          <Property Name="UDO" Type="bit" Nullable="false" />
+          <Property Name="Sroksizo" Type="int" Nullable="false" />
+          <Property Name="Kooficent" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="YKRF">
+          <Key>
+            <PropertyRef Name="IDYK" />
+          </Key>
+          <Property Name="IDYK" Type="int" Nullable="false" />
+          <Property Name="Stat" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="textstat" Type="ntext" Nullable="false" />
+          <Property Name="Heavy" Type="nvarchar" MaxLength="20" Nullable="false" />
+          <Property Name="srok" Type="int" Nullable="false" />
+          <Property Name="udo" Type="bit" Nullable="false" />
+          <Property Name="workda" Type="bit" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Zeki">
+          <Key>
+            <PropertyRef Name="IDPIR" />
+          </Key>
+          <Property Name="IDPIR" Type="int" Nullable="false" />
+          <Property Name="FIO" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Gender" Type="nvarchar" MaxLength="15" Nullable="false" />
+          <Property Name="Birhday" Type="date" Nullable="false" />
+          <Property Name="Heatlh" Type="nvarchar" MaxLength="50" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ZekiRabota">
+          <Key>
+            <PropertyRef Name="IDRAB" />
+          </Key>
+          <Property Name="IDRAB" Type="int" Nullable="false" />
+          <Property Name="IDPIR" Type="int" Nullable="false" />
+          <Property Name="IDWORK" Type="int" Nullable="false" />
+          <Property Name="daywork" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="hourwork" Type="int" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_Ychet_YKRF">
+          <End Role="YKRF" Type="Self.YKRF" Multiplicity="1" />
+          <End Role="Ychet" Type="Self.Ychet" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="YKRF">
+              <PropertyRef Name="IDYK" />
+            </Principal>
+            <Dependent Role="Ychet">
+              <PropertyRef Name="IDYK" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Ychet_Zeki">
+          <End Role="Zeki" Type="Self.Zeki" Multiplicity="1" />
+          <End Role="Ychet" Type="Self.Ychet" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Zeki">
+              <PropertyRef Name="IDPIR" />
+            </Principal>
+            <Dependent Role="Ychet">
+              <PropertyRef Name="IDPIR" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_ZekiRabota_Rabota">
+          <End Role="Rabota" Type="Self.Rabota" Multiplicity="1" />
+          <End Role="ZekiRabota" Type="Self.ZekiRabota" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Rabota">
+              <PropertyRef Name="IDWORK" />
+            </Principal>
+            <Dependent Role="ZekiRabota">
+              <PropertyRef Name="IDWORK" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_ZekiRabota_Zeki">
+          <End Role="Zeki" Type="Self.Zeki" Multiplicity="1" />
+          <End Role="ZekiRabota" Type="Self.ZekiRabota" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Zeki">
+              <PropertyRef Name="IDPIR" />
+            </Principal>
+            <Dependent Role="ZekiRabota">
+              <PropertyRef Name="IDPIR" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="Хранилище ikdatebaseModelContainer">
+          <EntitySet Name="Rabota" EntityType="Self.Rabota" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Ychet" EntityType="Self.Ychet" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="YKRF" EntityType="Self.YKRF" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Zeki" EntityType="Self.Zeki" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ZekiRabota" EntityType="Self.ZekiRabota" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_Ychet_YKRF" Association="Self.FK_Ychet_YKRF">
+            <End Role="YKRF" EntitySet="YKRF" />
+            <End Role="Ychet" EntitySet="Ychet" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Ychet_Zeki" Association="Self.FK_Ychet_Zeki">
+            <End Role="Zeki" EntitySet="Zeki" />
+            <End Role="Ychet" EntitySet="Ychet" />
+          </AssociationSet>
+          <AssociationSet Name="FK_ZekiRabota_Rabota" Association="Self.FK_ZekiRabota_Rabota">
+            <End Role="Rabota" EntitySet="Rabota" />
+            <End Role="ZekiRabota" EntitySet="ZekiRabota" />
+          </AssociationSet>
+          <AssociationSet Name="FK_ZekiRabota_Zeki" Association="Self.FK_ZekiRabota_Zeki">
+            <End Role="Zeki" EntitySet="Zeki" />
+            <End Role="ZekiRabota" EntitySet="ZekiRabota" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="ikdatebaseModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Rabota">
+          <Key>
+            <PropertyRef Name="IDWORK" />
+          </Key>
+          <Property Name="IDWORK" Type="Int32" Nullable="false" />
+          <Property Name="prof" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="needskill" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="workkooficent" Type="Int32" Nullable="false" />
+          <Property Name="money" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="ZekiRabota" Relationship="Self.FK_ZekiRabota_Rabota" FromRole="Rabota" ToRole="ZekiRabota" />
+        </EntityType>
+        <EntityType Name="Ychet">
+          <Key>
+            <PropertyRef Name="IDYCH" />
+          </Key>
+          <Property Name="IDYCH" Type="Int32" Nullable="false" />
+          <Property Name="IDYK" Type="Int32" Nullable="false" />
+          <Property Name="IDPIR" Type="Int32" Nullable="false" />
+          <Property Name="UDO" Type="Boolean" Nullable="false" />
+          <Property Name="Sroksizo" Type="Int32" Nullable="false" />
+          <Property Name="Kooficent" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="YKRF" Relationship="Self.FK_Ychet_YKRF" FromRole="Ychet" ToRole="YKRF" />
+          <NavigationProperty Name="Zeki" Relationship="Self.FK_Ychet_Zeki" FromRole="Ychet" ToRole="Zeki" />
+        </EntityType>
+        <EntityType Name="YKRF">
+          <Key>
+            <PropertyRef Name="IDYK" />
+          </Key>
+          <Property Name="IDYK" Type="Int32" Nullable="false" />
+          <Property Name="Stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="textstat" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Heavy" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="srok" Type="Int32" Nullable="false" />
+          <Property Name="udo" Type="Boolean" Nullable="false" />
+          <Property Name="workda" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Ychet" Relationship="Self.FK_Ychet_YKRF" FromRole="YKRF" ToRole="Ychet" />
+        </EntityType>
+        <EntityType Name="Zeki">
+          <Key>
+            <PropertyRef Name="IDPIR" />
+          </Key>
+          <Property Name="IDPIR" Type="Int32" Nullable="false" />
+          <Property Name="FIO" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Gender" Type="String" MaxLength="15" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Birhday" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Heatlh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Ychet" Relationship="Self.FK_Ychet_Zeki" FromRole="Zeki" ToRole="Ychet" />
+          <NavigationProperty Name="ZekiRabota" Relationship="Self.FK_ZekiRabota_Zeki" FromRole="Zeki" ToRole="ZekiRabota" />
+        </EntityType>
+        <EntityType Name="ZekiRabota">
+          <Key>
+            <PropertyRef Name="IDRAB" />
+          </Key>
+          <Property Name="IDRAB" Type="Int32" Nullable="false" />
+          <Property Name="IDPIR" Type="Int32" Nullable="false" />
+          <Property Name="IDWORK" Type="Int32" Nullable="false" />
+          <Property Name="daywork" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="hourwork" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="Rabota" Relationship="Self.FK_ZekiRabota_Rabota" FromRole="ZekiRabota" ToRole="Rabota" />
+          <NavigationProperty Name="Zeki" Relationship="Self.FK_ZekiRabota_Zeki" FromRole="ZekiRabota" ToRole="Zeki" />
+        </EntityType>
+        <Association Name="FK_ZekiRabota_Rabota">
+          <End Role="Rabota" Type="Self.Rabota" Multiplicity="1" />
+          <End Role="ZekiRabota" Type="Self.ZekiRabota" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Rabota">
+              <PropertyRef Name="IDWORK" />
+            </Principal>
+            <Dependent Role="ZekiRabota">
+              <PropertyRef Name="IDWORK" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Ychet_YKRF">
+          <End Role="YKRF" Type="Self.YKRF" Multiplicity="1" />
+          <End Role="Ychet" Type="Self.Ychet" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="YKRF">
+              <PropertyRef Name="IDYK" />
+            </Principal>
+            <Dependent Role="Ychet">
+              <PropertyRef Name="IDYK" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Ychet_Zeki">
+          <End Role="Zeki" Type="Self.Zeki" Multiplicity="1" />
+          <End Role="Ychet" Type="Self.Ychet" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Zeki">
+              <PropertyRef Name="IDPIR" />
+            </Principal>
+            <Dependent Role="Ychet">
+              <PropertyRef Name="IDPIR" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_ZekiRabota_Zeki">
+          <End Role="Zeki" Type="Self.Zeki" Multiplicity="1" />
+          <End Role="ZekiRabota" Type="Self.ZekiRabota" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Zeki">
+              <PropertyRef Name="IDPIR" />
+            </Principal>
+            <Dependent Role="ZekiRabota">
+              <PropertyRef Name="IDPIR" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="ikdatebaseEntities1" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Rabota" EntityType="Self.Rabota" />
+          <EntitySet Name="Ychet" EntityType="Self.Ychet" />
+          <EntitySet Name="YKRF" EntityType="Self.YKRF" />
+          <EntitySet Name="Zeki" EntityType="Self.Zeki" />
+          <EntitySet Name="ZekiRabota" EntityType="Self.ZekiRabota" />
+          <AssociationSet Name="FK_ZekiRabota_Rabota" Association="Self.FK_ZekiRabota_Rabota">
+            <End Role="Rabota" EntitySet="Rabota" />
+            <End Role="ZekiRabota" EntitySet="ZekiRabota" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Ychet_YKRF" Association="Self.FK_Ychet_YKRF">
+            <End Role="YKRF" EntitySet="YKRF" />
+            <End Role="Ychet" EntitySet="Ychet" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Ychet_Zeki" Association="Self.FK_Ychet_Zeki">
+            <End Role="Zeki" EntitySet="Zeki" />
+            <End Role="Ychet" EntitySet="Ychet" />
+          </AssociationSet>
+          <AssociationSet Name="FK_ZekiRabota_Zeki" Association="Self.FK_ZekiRabota_Zeki">
+            <End Role="Zeki" EntitySet="Zeki" />
+            <End Role="ZekiRabota" EntitySet="ZekiRabota" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="Хранилище ikdatebaseModelContainer" CdmEntityContainer="ikdatebaseEntities1">
+          <EntitySetMapping Name="Rabota">
+            <EntityTypeMapping TypeName="ikdatebaseModel.Rabota">
+              <MappingFragment StoreEntitySet="Rabota">
+                <ScalarProperty Name="IDWORK" ColumnName="IDWORK" />
+                <ScalarProperty Name="prof" ColumnName="prof" />
+                <ScalarProperty Name="needskill" ColumnName="needskill" />
+                <ScalarProperty Name="workkooficent" ColumnName="workkooficent" />
+                <ScalarProperty Name="money" ColumnName="money" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Ychet">
+            <EntityTypeMapping TypeName="ikdatebaseModel.Ychet">
+              <MappingFragment StoreEntitySet="Ychet">
+                <ScalarProperty Name="IDYCH" ColumnName="IDYCH" />
+                <ScalarProperty Name="IDYK" ColumnName="IDYK" />
+                <ScalarProperty Name="IDPIR" ColumnName="IDPIR" />
+                <ScalarProperty Name="UDO" ColumnName="UDO" />
+                <ScalarProperty Name="Sroksizo" ColumnName="Sroksizo" />
+                <ScalarProperty Name="Kooficent" ColumnName="Kooficent" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="YKRF">
+            <EntityTypeMapping TypeName="ikdatebaseModel.YKRF">
+              <MappingFragment StoreEntitySet="YKRF">
+                <ScalarProperty Name="IDYK" ColumnName="IDYK" />
+                <ScalarProperty Name="Stat" ColumnName="Stat" />
+                <ScalarProperty Name="textstat" ColumnName="textstat" />
+                <ScalarProperty Name="Heavy" ColumnName="Heavy" />
+                <ScalarProperty Name="srok" ColumnName="srok" />
+                <ScalarProperty Name="udo" ColumnName="udo" />
+                <ScalarProperty Name="workda" ColumnName="workda" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Zeki">
+            <EntityTypeMapping TypeName="ikdatebaseModel.Zeki">
+              <MappingFragment StoreEntitySet="Zeki">
+                <ScalarProperty Name="IDPIR" ColumnName="IDPIR" />
+                <ScalarProperty Name="FIO" ColumnName="FIO" />
+                <ScalarProperty Name="Gender" ColumnName="Gender" />
+                <ScalarProperty Name="Birhday" ColumnName="Birhday" />
+                <ScalarProperty Name="Heatlh" ColumnName="Heatlh" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ZekiRabota">
+            <EntityTypeMapping TypeName="ikdatebaseModel.ZekiRabota">
+              <MappingFragment StoreEntitySet="ZekiRabota">
+                <ScalarProperty Name="IDRAB" ColumnName="IDRAB" />
+                <ScalarProperty Name="IDPIR" ColumnName="IDPIR" />
+                <ScalarProperty Name="IDWORK" ColumnName="IDWORK" />
+                <ScalarProperty Name="daywork" ColumnName="daywork" />
+                <ScalarProperty Name="hourwork" ColumnName="hourwork" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Нет" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>
